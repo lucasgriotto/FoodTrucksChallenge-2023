@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">FoodTrucksChallenge</string>
+    <string name="food_trucks">Food Trucks</string>
+    <string name="retry">Retry</string>
+    <string name="all_food_trucks_closed">All food trucks are closed right now</string>
+    <string name="map">Map</string>
+
+    <string name="error_connection">Please check your internet connection</string>
+    <string name="error_general">Something went wrong</string>
+</resources>

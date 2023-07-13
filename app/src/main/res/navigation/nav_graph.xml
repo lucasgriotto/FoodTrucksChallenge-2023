@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/foodTrucksFragment">
+
+    <fragment
+        android:id="@+id/foodTrucksFragment"
+        android:name="com.griotto.foodtruck.presentation.ui.foodtrucks.FoodTrucksFragment"
+        android:label="@string/food_trucks"
+        tools:layout="@layout/fragment_food_trucks">
+        <action
+            android:id="@+id/action_foodTrucksFragment_to_foodTrucksMapsFragment"
+            app:destination="@id/foodTrucksMapsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/foodTrucksMapsFragment"
+        android:name="com.griotto.foodtruck.presentation.ui.foodtrucksmap.FoodTrucksMapsFragment"
+        android:label="@string/food_trucks"
+        tools:layout="@layout/fragment_food_trucks_maps" />
+
+</navigation>
