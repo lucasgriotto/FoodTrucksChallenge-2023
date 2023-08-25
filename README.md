@@ -97,12 +97,12 @@ https://github.com/lucasgriotto/FoodTrucksChallenge-2023/assets/44008863/7f7581a
 
 - Implementation of swipe refresh adding DiffUtil to the list adapter.
 
-## Feedback
+## Feedback of the process
 
 I received
 this: `I wanted to let you know I've received very positive feedback on your take home assignment and we'd like to set you up for the final interview series.`
 
-After the technical
+After the technical and behavioural
 interview: ` I wanted to let you know that we have completed our interviews and you are part of the final shortlist`
 
 Final result: `I got the job`
